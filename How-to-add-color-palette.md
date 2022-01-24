@@ -10,7 +10,9 @@ To begin with, make sure you have the accurate data below.
 6. The [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1) the city is located in.
 7. The [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and its language name in English if the city name is officially spelled in a language other than English.
 
-### Step by step procedure
+---
+
+## Step by step procedure
 
 Baku, a city in Azerbaijan.
 

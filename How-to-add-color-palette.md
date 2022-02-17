@@ -39,17 +39,17 @@ Baku, a city in Azerbaijan.
 
 3. Country code and city names in several languages:
 
-    ```
+    ```json
     {
-        id: 'baku',
-        country: 'AZ',
-        name: {
-            en: 'Baku',
-            az: 'Bakı',
-            'zh-Hans': '巴库',
-            'zh-Hant': '巴庫',
-        },
-    },
+        "id": "baku",
+        "country": "AZ",
+        "name": {
+            "en": "Baku",
+            "az": "Bakı",
+            "zh-Hans": "巴库",
+            "zh-Hant": "巴庫"
+        }
+    }
     ```
 
     > The id should be the city name in lower case with quotation marks around.
@@ -58,20 +58,37 @@ Baku, a city in Azerbaijan.
 
     > The `az` in `name` field is exactly what you texted in `2. ISO language name and its `639-1` language code, if applicable:`.
 
+    > Country variants can be combined or further extended like
+    ```json
+    {
+        "name": {
+            "zh": "北京"
+        }
+    }
+
+    {
+        "name": {
+            "zh-Hans": "旧金山",
+            "zh-HK": "三藩市",
+            "zh-TW": "舊金山"
+        }
+    }
+    ```
+
 4. Color and foreground color for each line:
 
-    ```
+    ```json
     {
-        id: 'red',
-        name: {
-            en: 'Red Line',
-            az: 'Qırmızı xətt',
-            'zh-Hans': '红线',
-            'zh-Hant': '紅線',
+        "id": "red",
+        "name": {
+            "en": "Red Line",
+            "az": "Qırmızı xətt",
+            "zh-Hans": "红线",
+            "zh-Hant": "紅線",
         },
-        colour: '#EE1D23',
-        fg: #000,
-    },
+        "colour": "#EE1D23",
+        "fg": "#000"
+    }
     ```
 
     > Add `fg: #000,` if the foreground color needs to be black, and remove this line if it should be white.
@@ -84,45 +101,47 @@ Sankt Peterburg, a city in Russia.
 
 ```
 1. Data source:
-Wikipedia: http://en.wikipedia.org/wiki/Saint_Petersburg_Metro
-Official website: http://www.metro.spb.ru/
+[Wikipedia](http://en.wikipedia.org/wiki/Saint_Petersburg_Metro)
+[Official website](http://www.metro.spb.ru/)
 
 2. ISO language name and its `639-1` language code, if applicable:
 Russian = 'ru',
 
 3. Country code and city names in several languages:
 {
-    id: 'sanktPeterburg',
-    country: 'RU',
-    name: {
-        en: 'Sankt-Peterburg',
-        ru: 'Санкт-Петербург',
-        'zh-Hans': '圣彼得堡',
-        'zh-Hant': '聖彼得堡',
+    "id": "sanktPeterburg",
+    "country": "RU",
+    "name": {
+        "en": "Sankt-Peterburg",
+        "ru": "Санкт-Петербург",
+        "zh-Hans": "圣彼得堡",
+        "zh-Hant": "聖彼得堡",
     },
 },
 
 4. Color and foreground color for each line:
-{
-    id: 'spg1',
-    name: {
-        en: 'Line 1',
-        ru: 'Линия 1 ',
-        'zh-Hans': '1号线',
-        'zh-Hant': '1號線',
+[
+    {
+        "id": "spg1",
+        "name": {
+            "en": "Line 1",
+            "ru": "Линия 1",
+            "zh-Hans": "1号线",
+            "zh-Hant": "1號線"
+        },
+        "colour": "#D51D2E"
     },
-    colour: '#D51D2E',
-},
-{
-    id: 'spg2',
-    name: {
-        en: 'Line 2',
-        ru: 'Линия 2 ',
-        'zh-Hans': '2号线',
-        'zh-Hant': '2號線',
-    },
-    colour: '#177ECE',
-},
+    {
+        "id": "spg2",
+        "name": {
+            "en": "Line 2",
+            "ru": "Линия 2",
+            "zh-Hans": "2号线",
+            "zh-Hant": "2號線"
+        },
+        "colour": "#177ECE"
+    }
+]
 
 ```
 
@@ -150,6 +169,7 @@ Russian = 'ru',
     Spanish = 'es',
     Persian = 'fa',
     Portuguese = 'pt',
+    Romanian = 'ro',
     Russian = 'ru',
     Swedish = 'sv',
     Turkish = 'tr',

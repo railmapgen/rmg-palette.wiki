@@ -56,7 +56,7 @@ Baku, a city in Azerbaijan.
 
     > For the `country` field, see [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1).
 
-    > The `az` in `name` field is exactly what you texted in `2. ISO language name and its `639-1` language code, if applicable:`.
+    > The `az` in `name` field is exactly what you texted in `2. ISO language name and its 639-1 language code, if applicable:`.
 
     > Country variants can be combined or further extended like
     ```json

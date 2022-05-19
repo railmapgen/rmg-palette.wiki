@@ -1,4 +1,4 @@
-This is the manual on how to add color palettes for [*RailMapGenerator*](https://github.com/wongchito/RailMapGenerator), the underlying metro line color database for cities around the world.
+This is the manual on how to add color palettes for [*RailMapGenerator*](https://github.com/railmapgen/rmg), the underlying metro line color database for cities around the world.
 
 To begin with, make sure you have the accurate data below.
 

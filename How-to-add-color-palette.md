@@ -1,3 +1,15 @@
+Our [interactive color palette website](https://railmapgen.github.io/rmg-palette/) is online! 🎉
+
+By using this website, you can add a new city or edit an existing city and open a change request with the help of the bot.
+
+![image](https://user-images.githubusercontent.com/3353040/175966061-f3a2477f-bbf6-4e7d-b55a-f41d687ffdc5.png)
+
+![image](https://user-images.githubusercontent.com/3353040/175966175-adbfc334-47b0-426e-bc16-6f4924229bbf.png)
+
+Below are manuals for the previous submitting process which are not recommended anymore.
+
+---
+
 This is the manual on how to add color palettes for [*RailMapGenerator*](https://github.com/railmapgen/rmg), the underlying metro line color database for cities around the world.
 
 To begin with, make sure you have the accurate data below.

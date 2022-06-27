@@ -6,6 +6,10 @@ By using this website, you can add a new city or edit an existing city and open 
 
 ![image](https://user-images.githubusercontent.com/3353040/175966175-adbfc334-47b0-426e-bc16-6f4924229bbf.png)
 
+![image](https://user-images.githubusercontent.com/3353040/175966847-fa831fc0-2022-4db8-b140-d121ce58671b.png)
+
+![image](https://user-images.githubusercontent.com/3353040/175966739-bcc5c1e9-cd30-4110-969e-ea4455976908.png)
+
 Below are manuals for the previous submitting process which are not recommended anymore.
 
 ---

@@ -1,6 +1,6 @@
 Our [interactive color palette website](https://railmapgen.github.io/rmg-palette/) is online! 🎉
 
-By using this website, you can add a new city or edit an existing city . Our bot will also simplify the process to open a change request.
+By using this website, you can add a new city or edit an existing city. Our bot will also simplify the process to open a change request.
 
 ![image](https://user-images.githubusercontent.com/3353040/175966061-f3a2477f-bbf6-4e7d-b55a-f41d687ffdc5.png)
 

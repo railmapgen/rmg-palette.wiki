@@ -31,7 +31,11 @@ In following steps, we use Shanghai, a city in China, as example.
 
 ![image](https://user-images.githubusercontent.com/3353040/175966739-bcc5c1e9-cd30-4110-969e-ea4455976908.png)
 
-5. Once you opened issue editor, replace "Please provide any source or justification or we will not proceed with your request. (REPLACE ME)" (I highlighted this line in below screenshot) with the metro system's official and Wikipedia page with the source you used to edit/add color. This part is important, because we won't accept any submission without a good color source.
+5. Once you opened issue editor, replace:
+
+> Please provide any source or justification or we will not proceed with your request. (REPLACE ME)
+
+with the metro system's official and Wikipedia page with the source you used to edit/add color. This part is important, because we won't accept any submission without a good color source.
 
 ![image](https://user-images.githubusercontent.com/98044618/180812912-5d2ce619-99c0-4f84-9371-7966355da66e.png)
 

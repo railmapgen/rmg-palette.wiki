@@ -1,10 +1,10 @@
 Hi, welcome to RMG Palette.
 
-Since most palettes from RMG are submited by user who support us, to speed our process to manage any new color submission, we introduced our [interactive color palette website](https://railmapgen.github.io/rmg-palette/) so now you can add a new city's metro palette or edit palette from an existing city. Our bot will also simplify the process to open a change request.
+Since most palettes from RMG are submitted by contributors who support us, to speed our process to accept any new color contribution, we introduced our [interactive color palette website](https://railmapgen.github.io/rmg-palette/) so you can now add or update palette of new or existing cities. Our bot will also simplify the process to open a change request.
 
 The below part will help you understand how to use interactive color palette and submit your palette correctly.
 
-# Way 1: edit color directly on palette website
+## Add or edit color directly on the palette website (Recommended)
 To begin with, make sure you have the accurate data below.
 
 1. Data source where you get these colors.
@@ -14,36 +14,37 @@ To begin with, make sure you have the accurate data below.
 5. Corresponding rgb foreground colors (black or white).
 
 ---
-In following steps, we use Shanghai, a city in China, as example.
 
-1. After you opened the palette website, click the  "Country/Region" menu to choose the a country/region
-2. After the list of all city belong to the country/region you choose appear, find the city you want to edit then click the button with a pencil icon to edit. If the city you want to edit is not available in the list, click "Add a city" at top right of your browser page.
+In the following steps, we use Shanghai, a city in China, as an example.
+
+1. After you opened the palette website, click the  "Country/Region" menu to choose the country/region.
+2. After the list of all cities belonging to the country/region you choose to appear, find the city you want to edit and click the button with a pencil icon to edit. If the city you want to edit is not available in the list, click "Add a city" at the top right of your browser page.
 
 ![image](https://user-images.githubusercontent.com/3353040/175966061-f3a2477f-bbf6-4e7d-b55a-f41d687ffdc5.png)
 
 ![image](https://user-images.githubusercontent.com/3353040/175966175-adbfc334-47b0-426e-bc16-6f4924229bbf.png)
 
-3. When you opened the edit page, you can feel free to add new color or edit existing color. Please notice, if you choose to add new color into the palette, do not delete other existing color.
+3. When you opened the edit page, you can feel free to add a new color or edit the existing color. Please notice, if you choose to add new color to the palette, do not delete other existing entries.
 
 ![image](https://user-images.githubusercontent.com/3353040/175966847-fa831fc0-2022-4db8-b140-d121ce58671b.png)
 
-4. If you finised edit, click "Submit", then click "1-click open issue". If you are facing some trouble by clicking "1-click open issue", click "copy" and following the instruction on the windew shown below:
+4. If you finished editing, click "Submit", then click "1-click open issue". If you are facing some trouble by clicking "1-click open issue", click "copy" and follow the instruction on the window shown below:
 
 ![image](https://user-images.githubusercontent.com/3353040/175966739-bcc5c1e9-cd30-4110-969e-ea4455976908.png)
 
-5. Once you opened issue editor, replace:
+5. Once you opened the issue editor, replace:
 
 > Please provide any source or justification or we will not proceed with your request. (REPLACE ME)
 
-with the metro system's official and Wikipedia page with the source you used to edit/add color. This part is important, because we won't accept any submission without a good color source.
+with the metro system's official and Wikipedia page with the source, you used to edit/add color. This part is important because we won't accept any submission without a good color source.
 
 ![image](https://user-images.githubusercontent.com/98044618/180812912-5d2ce619-99c0-4f84-9371-7966355da66e.png)
 
 6. Click "Submit new issue", that's it, you successfully submit your color palette.
 
-# Way 2: submit manual-edited palette code (Not recommend)
+## Legacy contribution process (Not recommended)
 
-The following part is the old way to submit your palette. Since it need spend more time to complete, and it may let you mistaken submit an empty palette (like the screenshot below), this way is not recommend.
+The following part is the old way to submit your palette. Since it needs spend more time to complete, and it may let you mistakenly submit an empty palette (like the screenshot below), this way is not recommended.
 
 ![image](https://user-images.githubusercontent.com/98044618/180816436-8c27429b-934e-4253-9818-9572aeb040fc.png)
 
@@ -58,7 +59,7 @@ To begin with, make sure you have the accurate data below.
 7. The [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and its language name in English if the city name is officially spelled in a language other than English.
 
 ---
-In following steps, we use Baku, a city in Azerbaijan, as example.
+In the following steps, we use Baku, a city in Azerbaijan, as an example.
 
 1. Data source:
 
@@ -139,7 +140,7 @@ In following steps, we use Baku, a city in Azerbaijan, as example.
 
     > The `az` in `name` is exactly what you entered in `2. ISO language name and its `639-1` language code, if applicable:`.
 
-## Example
+### Example
 
 Sankt Peterburg, a city in Russia.
 
@@ -189,7 +190,7 @@ Russian = 'ru',
 
 ```
 
-## Appendix A: Known Languages
+### Appendix A: Known Languages
 
 ```
     Azerbaijani = 'az',
